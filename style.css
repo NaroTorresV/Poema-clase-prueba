@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.spacer{
+    height: 100vh;
+}
+
+.poem-section{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem;
+}
+
+.poem-wrapper{
+    width:min(900px, 100%); /*rangos*/
+}
+
+.poem-title{
+    margin: 0 0 3rem 0;
+    font-size: clamp(2rem,4vw,3.5rem); /*rangos*/
+    font-weight: normal;
+    line-height: 1.1;
+}
+
+.poem-line{
+    position: relative;
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+}
+
+.poem-text{
+    display: block;
+    font-size: clamp(1.1rem,2vw,1.8rem);
+    line-height: 1.6;
+    letter-spacing: 0.01em; /*USTEDES NO MODIFIQUEN SU ESPACIADO, ES SOLO PARA EL SCROLL EN ESTE EJERCICIO*/
+} /*em tambien es una medida nueva, sale del tamaño de su contenedor*/
+
+.poem-mask{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    transform: translateX(0%);
+    will-change: transform; /*indica que siempre va a cambiar, ayuda al rendimiento de la pagina*/
+}
